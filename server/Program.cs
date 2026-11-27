@@ -1,15 +1,17 @@
 ﻿using System;
+
 class Program
 {
     static void Main()
     {
+        Console.WriteLine("Привет!");
+        Console.WriteLine("ФИО: Коновалова Ангелина");
+        Console.WriteLine("Группа: ИСП242");
+        Console.WriteLine($"Дата: {DateTime.Now}");
+
         while (true)
         {
-            Console.Clear();
-            Console.WriteLine("Привет!");
-            Console.WriteLine("ФИО: Коновалова Ангелина");
-            Console.WriteLine("Группа: ИСП242");
-            Console.WriteLine($"Дата: {DateTime.Now}\n");
+            Console.WriteLine("\nМеню:");
             Console.WriteLine("1 — Показать ФИО");
             Console.WriteLine("2 — Показать группу");
             Console.WriteLine("3 — Показать дату");
@@ -17,6 +19,7 @@ class Program
             Console.Write("Выберите пункт: ");
 
             string choice = Console.ReadLine();
+
             if (choice == "1") Console.WriteLine("Коновалова Ангелина");
             else if (choice == "2") Console.WriteLine("ИСП242");
             else if (choice == "3") Console.WriteLine(DateTime.Now);

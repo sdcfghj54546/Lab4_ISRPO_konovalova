@@ -30,7 +30,7 @@ git status
 ![Скриншот браузера](../repo/browser_Коновалова.png)
 
 **Ссылки:**
-* [Внешняя ссылка на GitHub](https://github.com)
+* [Внешняя ссылка на GitHub](https://github.com/sdcfghj54546/Lab4_ISRPO_konovalova.git)
 * [Внутренняя ссылка на главную страницу](../README.md)
 
 **Чекбоксы:**
